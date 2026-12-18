@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.1.5"
+  version: "0.1.6"
 
 package:
   name: jupyverse-contents
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/j/jupyverse-contents/jupyverse_contents-${{ version }}.tar.gz
-    sha256: ad9b54ce125e7ddb7812faeb541d2d38cb0032797145834ff3e2ac10c07848b9
+    sha256: 4214b20aaef7c4815c0655d3cc4020327f6c827cb3473f165ea38ed892d33e75
 
 build:
   noarch: python
@@ -27,7 +27,7 @@ requirements:
     - anyio
     - anyioutils
     - fastapi-core
-    - jupyverse-api >=0.15.0,<0.16.0
+    - jupyverse-api >=0.15.0,<0.17.0
     - jupyverse-auth >=0.2.0,<0.3.0
     - pydantic
 
